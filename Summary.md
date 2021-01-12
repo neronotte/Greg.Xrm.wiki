@@ -3,4 +3,4 @@ Greg.Xrm project is a container for several XrmToolBox tools.
 # Tool list
 
 - _n.EnvironmentComparer
-_ _n.SolutionManager
+- _n.SolutionManager
