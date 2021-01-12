@@ -1,4 +1,4 @@
-Greg.Xrm project is a container for several XrmToolBox tools.
+**Greg.Xrm** project is a container for several XrmToolBox tools.
 
 # Tool list
 
